@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Eugene Goncharov — Senior UX/UI Engineer: product design, design systems and React. Vancouver area, BC.">
+<meta property="og:title" content="Eugene Goncharov — Senior UX/UI Engineer">
+<meta property="og:description" content="Product design, design systems and React. 20+ years on the web.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap">
+<title>Eugene Goncharov — Senior UX/UI Engineer</title>
+<style>
+  @page { size: Letter; margin: 0; }
+  :root {
+    --ink: #1b2233;
+    --ink-2: #4a5263;
+    --ink-3: #7b8292;
+    --rule: #e3e5ea;
+    --side: #f4f5f7;
+    --accent: #2f4a8a;
+    --accent-soft: #e8edf7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { font-family: "Inter", sans-serif; color: var(--ink); font-size: 9.1pt; line-height: 1.45;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; font-feature-settings: "ss01", "cv11"; }
+  .page { width: 8.5in; height: 11in; grid-template-rows: 11in; display: grid; grid-template-columns: 2.45in 1fr; overflow: hidden; page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .side { background: var(--side); padding: 0.45in 0.3in 0.4in 0.4in; display: flex; flex-direction: column; gap: 14pt; }
+  .main { padding: 0.45in 0.5in 0.4in 0.42in; display: flex; flex-direction: column; gap: 13pt; }
+
+  .photo { width: 1.4in; height: 1.4in; border-radius: 50%; object-fit: cover; display: block;
+    box-shadow: 0 0 0 4pt #fff, 0 0 0 5pt var(--rule); margin: 0 0 2pt 0.06in; }
+
+  .h { font-size: 7.4pt; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 7pt; }
+  .side .h { padding-bottom: 5pt; border-bottom: 1px solid var(--rule); }
+
+  .contact { display: flex; flex-direction: column; gap: 5pt; }
+  .contact-row { display: grid; grid-template-columns: 11pt 1fr; gap: 6pt; align-items: start; color: var(--ink-2); font-size: 8.4pt; }
+  .contact-row svg { width: 9pt; height: 9pt; margin-top: 2pt; stroke: var(--accent); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .contact-link { color: var(--ink); text-decoration: none; word-break: break-word; }
+
+  .skill-group { margin-bottom: 5pt; }
+  .skill-group-name { font-weight: 600; font-size: 8.4pt; margin-bottom: 3pt; }
+  .tags { display: flex; flex-wrap: wrap; gap: 2.5pt; }
+  .tag { font-size: 7.6pt; padding: 1.5pt 5pt; border-radius: 3pt; background: #fff; border: 1px solid var(--rule); color: var(--ink-2); }
+
+  .side-item { margin-bottom: 7pt; }
+  .side-item-title { font-weight: 600; font-size: 8.4pt; }
+  .side-item-meta { color: var(--ink-3); font-size: 7.8pt; }
+  .side-text { color: var(--ink-2); font-size: 8.2pt; }
+
+  .name { font-family: "Inter Display", "Inter", sans-serif; font-weight: 300; font-size: 30pt; line-height: 1.02; letter-spacing: -0.02em; }
+  .name-strong { font-weight: 600; }
+  .role { margin-top: 6pt; font-size: 10.5pt; font-weight: 500; color: var(--accent); letter-spacing: 0.01em; }
+  .summary { margin-top: 8pt; font-size: 9.2pt; line-height: 1.55; color: var(--ink-2); max-width: 4.9in; }
+  .summary-strong { color: var(--ink); font-weight: 500; }
+
+  .highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8pt; }
+  .hl { background: var(--accent-soft); border-radius: 5pt; padding: 7pt 9pt; }
+  .hl-num { font-family: "Inter Display", "Inter", sans-serif; font-size: 15pt; white-space: nowrap; font-weight: 600; color: var(--accent); line-height: 1.1; }
+  .hl-label { font-size: 7.6pt; color: var(--ink-2); line-height: 1.3; }
+
+  .job { display: grid; grid-template-columns: 1fr auto; column-gap: 10pt; padding: 0 0 8pt 12pt; position: relative; border-left: 1px solid var(--rule); margin-left: 3pt; }
+  .job:last-child { padding-bottom: 0; }
+  .job::before { content: ""; position: absolute; left: -4pt; top: 3.5pt; width: 7pt; height: 7pt; border-radius: 50%; background: #fff; border: 1.5px solid var(--accent); }
+  .job-title { font-weight: 600; font-size: 10pt; line-height: 1.3; }
+  .job-org { color: var(--ink-2); font-size: 8.8pt; }
+  .job-org-name { color: var(--ink); font-weight: 500; }
+  .job-when { text-align: right; color: var(--ink-3); font-size: 8pt; white-space: nowrap; padding-top: 1.5pt; }
+  .job-body { grid-column: 1 / -1; margin-top: 4pt; }
+  .bullets { list-style: none; display: flex; flex-direction: column; gap: 2.5pt; }
+  .bullet { position: relative; padding-left: 10pt; color: var(--ink-2); }
+  .bullet::before { content: ""; position: absolute; left: 1pt; top: 5.2pt; width: 4pt; height: 1.2pt; background: var(--accent); }
+  .bullet-strong { color: var(--ink); font-weight: 500; }
+  .stack { margin-top: 4pt; font-size: 7.9pt; color: var(--ink-3); }
+  .stack-label { font-weight: 600; color: var(--ink-2); }
+
+  .project { padding: 8pt 10pt; border: 1px solid var(--rule); border-radius: 5pt; margin-bottom: 7pt; }
+  .project-head { display: flex; flex-direction: column; gap: 0; }
+  .project-name { font-weight: 600; font-size: 9.6pt; }
+  .project-link { font-size: 7.8pt; color: var(--accent); text-decoration: none; }
+  .project-text { color: var(--ink-2); margin-top: 4pt; }
+  .mini-head { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 10pt; border-bottom: 1px solid var(--rule); }
+  .mini-name { font-family: "Inter Display", "Inter", sans-serif; font-size: 13pt; font-weight: 300; }
+  .mini-role { font-size: 8pt; color: var(--ink-3); }
+
+  .inline-link { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+  .edu { color: var(--ink-2); }
+  .edu-when { color: var(--ink-3); font-size: 8pt; margin-left: 4pt; }
+  .h-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .contact-note { color: var(--ink-3); }
+  .footer-note { margin-top: auto; font-size: 7.4pt; color: var(--ink-3); text-align: right; }
+
+  /* ---------- web only ---------- */
+  .toolbar, .copy, .mobile-photo, .status { display: none; }
+  .print-only { display: grid; }
+  .when-sep { display: none; }
+  @media screen {
+    html, body { background: #e6e8ec; }
+    .page { background: #fff; margin: 64px auto 48px; height: auto; min-height: 11in; grid-template-rows: auto; box-shadow: 0 1px 2px rgb(0 0 0 / 6%), 0 12px 40px rgb(27 34 51 / 12%); border-radius: 6px; overflow: hidden; }
+    .print-only { display: none; }
+    .toolbar { display: flex; gap: 8px; position: fixed; top: 14px; right: 16px; z-index: 10; }
+    .btn { font: 500 13px/1 "Inter", sans-serif; color: var(--ink); background: #fff; border: 1px solid var(--rule); border-radius: 8px; padding: 9px 14px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 2px rgb(0 0 0 / 6%); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn:hover { filter: brightness(0.97); }
+    .btn:focus-visible, .copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .h { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .copy { display: inline-block; font: 500 10.5px/1 "Inter", sans-serif; letter-spacing: 0; text-transform: none; color: var(--ink-3); background: transparent; border: 1px solid transparent; border-radius: 5px; padding: 4px 7px; cursor: pointer; opacity: 0; transition: opacity .15s; }
+    .copy-block:hover .copy, .copy:focus-visible, .copy[data-done] { opacity: 1; border-color: var(--rule); background: #fff; }
+    .copy[data-done] { color: var(--accent); }
+    .status { display: block; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    html.copying .copy { display: none; }
+  }
+  @media screen and (hover: none) { .copy { opacity: 1; } }
+  @media screen and (max-width: 880px) {
+    .page { width: auto; margin: 0; min-height: 0; border-radius: 0; grid-template-columns: 1fr; box-shadow: none; }
+    .side { order: 2; padding: 28px 22px 36px; }
+    .main { padding: 72px 22px 28px; }
+    .photo { display: none; }
+    .mobile-photo { display: block; width: 96px; height: 96px; border-radius: 50%; object-fit: cover; margin-bottom: 14px; box-shadow: 0 0 0 3px #fff, 0 0 0 4px var(--rule); }
+    .name { font-size: 26pt; }
+    .toolbar { position: absolute; left: 12px; right: 12px; justify-content: flex-end; }
+  }
+  @media screen and (max-width: 560px) {
+    .highlights { grid-template-columns: 1fr; }
+    .job { grid-template-columns: 1fr; }
+    .job-when { text-align: left; padding-top: 2px; }
+    .job-when br { display: none; }
+    .when-sep { display: inline; }
+  }
+  @media print { .page { box-shadow: none; } }
+</style>
+</head>
+<body>
+<nav class="toolbar" aria-label="Resume actions">
+  <button type="button" class="btn" id="copy-all">Copy all text</button>
+  <a class="btn btn-primary" href="Eugene-Goncharov-Resume.pdf" download>Download PDF</a>
+</nav>
+<div class="status" role="status" aria-live="polite"></div>
+
+<!-- ============ PAGE 1 ============ -->
+<section class="page">
+  <aside class="side">
+    <img class="photo" src="photo.jpg" alt="Eugene Goncharov">
+
+    <div class="copy-block">
+      <div class="h"><span>Contact</span><button type="button" class="copy" aria-label="Copy Contact">Copy</button></div>
+      <div class="contact">
+        <div class="contact-row">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span>Surrey, BC, Canada<br>Open to Vancouver area on-site, hybrid or remote</span>
+        </div>
+        <div class="contact-row">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <a class="contact-link" href="mailto:4eugene@gmail.com">4eugene@gmail.com</a>
+        </div>
+        <div class="contact-row">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+          <a class="contact-link" href="https://www.linkedin.com/in/eugene-goncharov-73992b2a">linkedin.com/in/eugene-goncharov-73992b2a</a>
+        </div>
+        <div class="contact-row">
+          <svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          <a class="contact-link" href="https://github.com/drYauhen">github.com/drYauhen</a>
+        </div>
+        <div class="contact-row print-only">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          <a class="contact-link" href="https://dryauhen.github.io/">dryauhen.github.io <span class="contact-note">(online version)</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="copy-block">
+      <div class="h"><span>Skills</span><button type="button" class="copy" aria-label="Copy Skills">Copy</button></div>
+      <div class="skill-group">
+        <div class="skill-group-name">Design</div>
+        <div class="tags">
+          <span class="tag">Product design</span><span class="tag">UI / UX</span>
+          <span class="tag">Figma</span><span class="tag">Prototyping</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-name">Design systems</div>
+        <div class="tags">
+          <span class="tag">Design tokens (DTCG)</span><span class="tag">Style Dictionary</span><span class="tag">Storybook</span>
+          <span class="tag">Theming</span><span class="tag">Component APIs</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-name">Engineering</div>
+        <div class="tags">
+          <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">React Aria</span>
+          <span class="tag">GraphQL</span><span class="tag">CSS / Sass</span><span class="tag">Web Components</span>
+          <span class="tag">Vite</span><span class="tag">Webpack</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-name">Accessibility &amp; quality</div>
+        <div class="tags">
+          <span class="tag">WCAG 2.2 AA</span><span class="tag">Visual regression</span><span class="tag">Jest</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-name">AI</div>
+        <div class="tags">
+          <span class="tag">AI-assisted development</span><span class="tag">Claude Code</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="copy-block">
+      <div class="h"><span>Languages</span><button type="button" class="copy" aria-label="Copy Languages">Copy</button></div>
+      <div class="side-text">English — professional<br>Russian — native</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="copy-block">
+      <img class="mobile-photo" src="photo.jpg" alt="">
+      <h1 class="name">Eugene <span class="name-strong">Goncharov</span></h1>
+      <div class="h-row"><div class="role">Senior UX/UI Engineer · Design Systems · React</div><button type="button" class="copy" aria-label="Copy summary">Copy</button></div>
+      <p class="summary">
+        A designer who ships code. For more than <span class="summary-strong">20 years</span> I have worked where design meets the browser,
+        and for the last seven I owned UX/UI and the React frontend of a GovTech SaaS product, from Figma to production.
+        I build <span class="summary-strong">design systems</span> that designers and engineers both trust: token-driven,
+        accessible by default and documented well enough for people and AI agents alike.
+      </p>
+    </header>
+
+    <div class="highlights">
+      <div class="hl"><div class="hl-num">20+ yrs</div><div class="hl-label">designing and building for the web</div></div>
+      <div class="hl"><div class="hl-num">7+ yrs</div><div class="hl-label">owning UX/UI and React frontend of a SaaS product</div></div>
+      <div class="hl"><div class="hl-num">Figma → React</div><div class="hl-label">full cycle, from design to production code</div></div>
+    </div>
+
+    <div class="copy-block">
+      <div class="h"><span>Experience</span><button type="button" class="copy" aria-label="Copy Experience">Copy</button></div>
+
+      <div class="job">
+        <div>
+          <div class="job-title">Senior UX/UI Engineer</div>
+          <div class="job-org"><span class="job-org-name">Envisio</span> · GovTech SaaS · Vancouver, BC</div>
+        </div>
+        <div class="job-when">Dec 2018 – Apr 2026<span class="when-sep"> · </span><br>7 yrs 5 mos</div>
+        <div class="job-body">
+          <ul class="bullets">
+            <li class="bullet">Led <span class="bullet-strong">UX/UI design and React frontend</span> for a strategic-planning SaaS used by public-sector organizations, owning the full cycle from research and Figma to production.</li>
+            <li class="bullet">Created and single-handedly maintained the <span class="bullet-strong">in-house design system</span> the whole company built on: tokens, styles, components and a living style guide, shipped as an npm package.</li>
+            <li class="bullet">Delivered scalable interfaces with <span class="bullet-strong">React and GraphQL</span>; kept UX consistent and accessible (WCAG).</li>
+            <li class="bullet">Integrated and customized complex third-party UI (data grids, charting, advanced inputs) inside a maintainable React architecture.</li>
+            <li class="bullet">Brought <span class="bullet-strong">AI-assisted workflows</span> into product design and development.</li>
+          </ul>
+          <div class="stack"><span class="stack-label">Stack:</span> Figma, React, GraphQL, Sass, Style Dictionary, design tokens, accessibility, AI tools</div>
+        </div>
+      </div>
+
+      <div class="job">
+        <div>
+          <div class="job-title">Front-end Web Developer</div>
+          <div class="job-org"><span class="job-org-name">DFO Global Performance Commerce</span> · Vancouver, BC</div>
+        </div>
+        <div class="job-when">Apr 2015 – Dec 2018<span class="when-sep"> · </span><br>3 yrs 9 mos</div>
+        <div class="job-body">
+          <ul class="bullets">
+            <li class="bullet">Built e-commerce front ends with <span class="bullet-strong">React / Redux</span>, Pug, Sass and modern CSS.</li>
+            <li class="bullet">Covered UI with Jest, Enzyme and WebdriverIO / Selenium tests; built tooling with Webpack, Gulp and PostCSS.</li>
+          </ul>
+          <div class="stack"><span class="stack-label">Stack:</span> React, Redux, Emotion, Foundation, Bootstrap, Webpack, Node, Chrome APIs, Photoshop, Illustrator, Figma</div>
+        </div>
+      </div>
+
+      <div class="job">
+        <div>
+          <div class="job-title">Web Developer / Web Designer</div>
+          <div class="job-org"><span class="job-org-name">TELUS</span> · Vancouver, BC</div>
+        </div>
+        <div class="job-when">Feb 2008 – Jan 2015<span class="when-sep"> · </span><br>7 yrs</div>
+        <div class="job-body">
+          <ul class="bullets">
+            <li class="bullet">Designed and built web and Flash experiences for one of Canada's largest telecom companies.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div>
+          <div class="job-title">Web Designer / Developer</div>
+          <div class="job-org"><span class="job-org-name">Independent</span> · Santa Barbara, CA &amp; Burnaby, BC</div>
+        </div>
+        <div class="job-when">2004 – 2008</div>
+        <div class="job-body">
+          <ul class="bullets">
+            <li class="bullet">Web and graphic design, development and Flash for Race Face, Veeco Instruments, Anasys Instruments and other clients.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="copy-block">
+      <div class="h"><span>Education</span><button type="button" class="copy" aria-label="Copy Education">Copy</button></div>
+      <div class="edu"><span class="job-org-name">Belarusian State University of Informatics and Radioelectronics</span> · Bachelor's degree, Computer Engineering <span class="edu-when">1990 – 1995</span></div>
+    </div>
+  </main>
+</section>
+
+<script>
+  const status = document.querySelector('.status');
+  const textOf = (el) => {
+    document.documentElement.classList.add('copying');
+    const t = el.innerText.replace(/\n{3,}/g, '\n\n').trim();
+    document.documentElement.classList.remove('copying');
+    return t;
+  };
+  const copy = async (text, btn, label) => {
+    try { await navigator.clipboard.writeText(text); } catch { return; }
+    status.textContent = label + ' copied';
+    if (btn) {
+      const old = btn.textContent;
+      btn.textContent = 'Copied'; btn.dataset.done = '';
+      setTimeout(() => { btn.textContent = old; delete btn.dataset.done; }, 1600);
+    }
+  };
+  document.querySelectorAll('.copy').forEach((btn) => {
+    btn.addEventListener('click', () => copy(textOf(btn.closest('.copy-block')), btn, btn.getAttribute('aria-label').replace(/^Copy /, '')));
+  });
+  document.getElementById('copy-all').addEventListener('click', (e) => {
+    copy([textOf(document.querySelector('.main')), textOf(document.querySelector('.side'))].join('\n\n'), e.currentTarget, 'Resume');
+  });
+</script>
+</body>
+</html>
